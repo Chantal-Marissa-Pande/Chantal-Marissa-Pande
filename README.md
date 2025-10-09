@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @Chantal-Marissa-Pande
-- 👀 I’m interested in application development and artificial intelligence
+- 👀 I’m interested in cloud computing, application development and artificial intelligence
 - 🌱 I’m currently learning software engineering
 - 💞️ I’m looking to collaborate on projects in general
 - 📫 How to reach me chantalpande123@gmail.com
